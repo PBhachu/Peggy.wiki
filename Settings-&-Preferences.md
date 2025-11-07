@@ -22,7 +22,7 @@ This tab controls the main conversion behaviour.
 
 * OFF: (Default) All conversions happen instantly using default settings.
 
-* ON: The [Advanced Conversion Dialogue](https://www.google.com/search?q=httpsmd-Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
+* ON: The [Advanced Conversion Dialogue](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
 
 ### Delete originals:
 
@@ -34,7 +34,7 @@ This tab controls the main conversion behaviour.
 
 This tab lets you set 'hotkeys' to temporarily change Pegger's behavior for a single drop.
 
-* Force advanced dialogue: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://www.google.com/search?q=httpsmd-Advanced-Conversion-Dialogue), even if 'Show advanced dialogue' is turned off.
+* Force advanced dialogue: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue), even if 'Show advanced dialogue' is turned off.
 
 * Recursive folder drop: Hold this key (e.g., **⌥**) while dropping a folder to convert images in all of its subfolders.
 
