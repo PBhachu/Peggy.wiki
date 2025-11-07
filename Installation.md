@@ -1,7 +1,7 @@
-## Official Download (Recommended)
+## Official Download
 
 * This is the easiest way to get Pegger.
-* Visit the [my website](https://www.pbhachu.co.uk/experiments). (<-- Link to your website's download page)
+* Visit the [my website](https://www.pbhachu.co.uk/experiments).
 * Download the **Pegger.dmg** file.
 * Open the DMG, and drag **Pegger.app** into your **Applications** folder.
 
