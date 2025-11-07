@@ -14,7 +14,7 @@ You can also download the latest official release directly from the GitHub Relea
 
 Note: The first time you open the app, macOS may show a security warning. This is normal.
 
-### To approve the app:
+To approve the app:
 
 1. Go to your **Applications** folder.
 2. Right-click the **Pegger.app** icon and select 'Open' from the menu.
