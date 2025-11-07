@@ -3,7 +3,7 @@ Welcome to the Pegger wiki!
 ## Getting Started
 * [How to Use](https://github.com/PBhachu/Pegger/wiki/Usage) - Learn the basic drag-and-drop workflow.
 * [Settings & Preferences](https://github.com/PBhachu/Pegger/wiki/Settings-&-Preferences) - See how to customise your workflow.
-* [Advanced Conversion](https://www.google.com/search?q=httpsmd-Advanced-Conversion-Dialogue) - Unleash the full power of Pegger.
+* [Advanced Conversion](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue) - Unleash the full power of Pegger.
 
 ## Something's Wrong
 
