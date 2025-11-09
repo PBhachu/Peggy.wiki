@@ -1,14 +1,14 @@
 ## Official Download
 
 * This is the easiest way to get Pegger.
-* Visit the [my website](https://www.pbhachu.co.uk/experiments).
+* Visit the [my website](https://www.pbhachu.co.uk/pegger).
 * Download the **Pegger.dmg** file.
 * Open the DMG, and drag **Pegger.app** into your **Applications** folder.
 
 ## GitHub Releases
 
 You can also download the latest official release directly from the GitHub Releases page.
-1. Go to the [Releases Page](https://github.com/PBhachu/Pegger/releases). (<-- Link to your GitHub Releases)
+1. Go to the [Releases Page](https://github.com/PBhachu/Pegger/releases).
 2. Download the **Pegger.zip** or **Pegger.dmg** file from the latest release.
 3. Unzip (if needed) and drag **Pegger.app** into your **/Applications** folder.
 
