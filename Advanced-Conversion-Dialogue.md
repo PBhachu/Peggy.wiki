@@ -18,7 +18,7 @@ Compression Mode:
 
 * Quality: Lets you set a quality percentage (e.g., 80%). This is predictable and fast.
 
-* File Size: Lets you set a target file size (e.g., 500 KB). Pegger will try its best to hit that target, which is great for web uploads.
+* File Size: Lets you set a target file size (e.g., 500 KB). Peggy will try its best to hit that target, which is great for web uploads.
 
 ## Resize Output Images
 
