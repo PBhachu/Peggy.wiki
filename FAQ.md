@@ -1,6 +1,6 @@
-## What formats can Pegger convert from?
+## What formats can Peggy convert from?
 
-Pegger can read most image formats you can throw at it, including:
+Peggy can read most image formats you can throw at it, including:
 
 * PNG
 
@@ -18,9 +18,9 @@ Pegger can read most image formats you can throw at it, including:
 
 * ...and many more.
 
-## What formats can Pegger convert to?
+## What formats can Peggy convert to?
 
-You can choose your output format in the [Advanced Conversion Dialogue](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue). Supported formats include:
+You can choose your output format in the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue). Supported formats include:
 
 * JPEG (Default)
 
@@ -34,6 +34,6 @@ You can choose your output format in the [Advanced Conversion Dialogue](https://
 
 * GIF
 
-## Why is it called Pegger?
+## Why is it called Peggy?
 
-It's a play on the name 'JPEGger' - a lightweight app that makes JPEGs.
+It's a play on the name 'JPEGgy' - a lightweight app that makes JPEGs.
