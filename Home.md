@@ -9,7 +9,7 @@ Welcome to the Peggy wiki!
 
 If you have trouble using Peggy, head to the [issues](https://github.com/PBhachu/Peggy/issues) section.
 
-You can also read [how to gather information](https://github.com/PBhachu/Peggy/issues) to better share your issue.
+You can also read [how to gather information](https://github.com/PBhachu/Peggy/wiki/Report-an-Issue) to better share your issue.
 
 ## Thank You!
 Edits and improvements to the wiki are very welcome.
