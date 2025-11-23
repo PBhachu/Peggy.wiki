@@ -1,4 +1,4 @@
-You can open the Settings window at any time by selecting 'Pegger' from the top menu bar, then 'Settings...', or by pressing **⌘,** (Command-Comma) while the app is active.
+You can open the Settings window at any time by selecting 'Peggy' from the top menu bar, then 'Settings...', or by pressing **⌘,** (Command-Comma) while the app is active.
 
 The settings are split into three tabs:
 
@@ -22,7 +22,7 @@ This tab controls the main conversion behaviour.
 
 * OFF: (Default) All conversions happen instantly using default settings.
 
-* ON: The [Advanced Conversion Dialogue](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
+* ON: The [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
 
 ### Delete originals:
 
@@ -32,9 +32,9 @@ This tab controls the main conversion behaviour.
 
 ## Modifiers Tab
 
-This tab lets you set 'hotkeys' to temporarily change Pegger's behavior for a single drop.
+This tab lets you set 'hotkeys' to temporarily change Peggy's behavior for a single drop.
 
-* Force advanced dialogue: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Pegger/wiki/Advanced-Conversion-Dialogue), even if 'Show advanced dialogue' is turned off.
+* Force advanced dialogue: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue), even if 'Show advanced dialogue' is turned off.
 
 * Recursive folder drop: Hold this key (e.g., **⌥**) while dropping a folder to convert images in all of its subfolders.
 
@@ -48,4 +48,4 @@ This tab controls the app's general behaviour.
 
 * Show summary notification: Shows a notification with batch results after processing (e.g., 'Converted 5 files').
 
-* Quit Pegger after conversion: Automatically closes the app after a batch finishes.
+* Quit Peggy after conversion: Automatically closes the app after a batch finishes.
