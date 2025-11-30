@@ -1,3 +1,7 @@
+## How do I update Peggy?
+
+Peggy has a built-in updater. Just click 'Peggy' in the menu bar and select Check for Updates.... You don't need to download anything manually.
+
 ## What formats can Peggy convert from?
 
 Peggy can read most image formats you can throw at it, including:
