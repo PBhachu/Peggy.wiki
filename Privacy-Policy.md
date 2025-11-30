@@ -1,12 +1,16 @@
 Peggy is designed with your privacy as a top priority.
 
-## No Data Collection
+## Personal Data
 
-Peggy is a 100% local-first application. It does not collect, store, or transmit any personal data whatsoever.
+Peggy does not collect, store, or transmit any personal data. We do not track your usage, your files, or your conversion history
 
-It does not connect to the internet (other than to link to GitHub).
+## Internet Connection & Software Updates
 
-It does not include any analytics or tracking.
+The app only connects to the internet when checking for updates (either automatically or when you click 'Check for Updates').
+
+To ensure you receive the correct update for your computer, the update check sends your anonymous system profile (macOS version and CPU architecture, e.g., Apple Silicon vs. Intel).
+
+Apart from checking for updates, Peggy operates 100% locally on your machine.
 
 ## Local Settings & Logs
 
