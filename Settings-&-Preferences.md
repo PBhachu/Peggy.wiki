@@ -32,9 +32,9 @@ This tab controls the main conversion behaviour.
 
 ## Modifiers Tab
 
-This tab lets you set 'hotkeys' to temporarily change Peggy's behavior for a single drop.
+This tab lets you set 'hotkeys' to temporarily change Peggy's behaviour for a single drop.
 
-* Force advanced dialog: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-dialog), even if 'Show advanced dialog' is turned off.
+* Force advanced dialog: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialog](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-dialog), even if 'Show advanced dialog' is turned off.
 
 * Recursive folder drop: Hold this key (e.g., **⌥**) while dropping a folder to convert images in all of its subfolders.
 
