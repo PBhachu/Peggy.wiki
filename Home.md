@@ -3,7 +3,7 @@ Welcome to the Peggy wiki!
 ## Getting Started
 * [How to Use](https://github.com/PBhachu/Peggy/wiki/Usage) - Learn the basic drag-and-drop workflow.
 * [Settings & Preferences](https://github.com/PBhachu/Peggy/wiki/Settings-&-Preferences) - See how to customise your workflow.
-* [Advanced Conversion](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue) - Unleash the full power of Peggy.
+* [Advanced Conversion](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window) - Unleash the full power of Peggy.
 
 ## Something's Wrong
 
