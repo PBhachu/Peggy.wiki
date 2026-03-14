@@ -22,7 +22,7 @@ This tab controls the main conversion behaviour.
 
 * OFF: (Default) All conversions happen instantly using default settings.
 
-* ON: The [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
+* ON: The [Advanced Conversion Dialog](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
 
 ### Delete originals:
 
