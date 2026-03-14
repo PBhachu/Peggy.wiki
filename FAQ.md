@@ -24,7 +24,7 @@ Peggy can read most image formats you can throw at it, including:
 
 ## What formats can Peggy convert to?
 
-You can choose your output format in the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue). Supported formats include:
+You can choose your output format in the [Advanced Conversion Window](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window). Supported formats include:
 
 * JPEG (Default)
 
@@ -37,6 +37,12 @@ You can choose your output format in the [Advanced Conversion Dialogue](https://
 * BMP
 
 * GIF
+
+* WEBP
+
+* PSD
+
+* AVIF
 
 ## Why is it called Peggy?
 
