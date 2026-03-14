@@ -18,11 +18,11 @@ This tab controls the main conversion behaviour.
 
 * OFF: New files will have the same name as the original (e.g., **image.png** becomes **image.jpg**), potentially overwriting other files.
 
-### Show advanced dialogue:
+### Show advanced dialog:
 
 * OFF: (Default) All conversions happen instantly using default settings.
 
-* ON: The [Advanced Conversion Dialog](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue) will appear every time you drop files, giving you full control over the conversion.
+* ON: The [Advanced Conversion Dialog](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialog) will appear every time you drop files, giving you full control over the conversion.
 
 ### Delete originals:
 
@@ -34,7 +34,7 @@ This tab controls the main conversion behaviour.
 
 This tab lets you set 'hotkeys' to temporarily change Peggy's behavior for a single drop.
 
-* Force advanced dialogue: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Dialogue), even if 'Show advanced dialogue' is turned off.
+* Force advanced dialog: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Dialogue](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-dialog), even if 'Show advanced dialog' is turned off.
 
 * Recursive folder drop: Hold this key (e.g., **⌥**) while dropping a folder to convert images in all of its subfolders.
 
