@@ -1,8 +1,8 @@
-The Advanced Conversion Dialog gives you fine-grained control over each conversion. You can access it by:
+The Advanced Conversion Window gives you fine-grained control over each conversion. You can access it by:
 
 1. Turning on the master toggle in **Settings > Conversion**.
 
-2. Holding down the 'Force advanced dialog' modifier key (e.g., **⌘**) while dropping your files.
+2. Holding down the 'Force advanced window' modifier key (e.g., **⌘**) while dropping your files.
 
 Here are the options available:
 
