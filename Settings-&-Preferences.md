@@ -1,51 +1,59 @@
-You can open the Settings window at any time by selecting 'Peggy' from the top menu bar, then 'Settings...', or by pressing **⌘,** (Command-Comma) while the app is active.
+You can open the Settings window at any time by selecting 'Peggy' from the top menu bar, then 'Settings...', or by pressing **⌘,** (Command-Comma) while the app is active. Settings also opens on its own, showing the Introduction, the very first time you launch Peggy.
 
-The settings are split into three tabs:
+The settings are split into four tabs. You can jump between them with **⌘1** to **⌘4**.
 
 ## Conversion Tab
 
-This tab controls the main conversion behaviour.
+### Default
 
-### Save to a specific folder:
+These settings apply to every simple drop. Most can be overridden for a single conversion in the [Advanced Conversion Window](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window).
 
-* OFF: (Default) New files are saved right next to the originals.
+* **Conversion Format:** the format Peggy converts to. Choose JPEG (the default), PNG, HEIC or WEBP. For other formats, such as TIFF, BMP, GIF, PSD or AVIF, use the Advanced Conversion Window.
 
-* ON: All new files will be saved to one specific folder you choose.
+* **Output Folder:**
+  * Same as Source (default): new files are saved right next to the originals.
+  * Custom folder: all new files are saved to one folder you choose.
 
-### Add filename suffix:
+* **Delete Originals:**
+  * OFF (default): the original files are left untouched.
+  * ON: after a successful conversion, the original is moved to the Trash.
 
-* ON: (Default) Appends text (e.g., **_converted**) to new filenames. You can customise the suffix.
+* **Include Subfolders:**
+  * OFF (default): when you drop a folder, only the files at its top level are converted.
+  * ON: files in all of its subfolders are converted too.
 
-* OFF: New files will have the same name as the original (e.g., **image.png** becomes **image.jpg**), potentially overwriting other files.
+* **File Naming:**
+  * OFF (default): the new file keeps the original name (for example **image.png** becomes **image.jpeg**).
+  * ON: a template box appears where you can rename every converted file using placeholders such as the original name, a number, the date, or the image size. See [File Naming](https://github.com/PBhachu/Peggy/wiki/File-Naming) for the full list.
 
-### Show advanced window:
+### Global
 
-* OFF: (Default) All conversions happen instantly using default settings.
+These apply everywhere in Peggy.
 
-* ON: The [Advanced Conversion Window](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window) will appear every time you drop files, giving you full control over the conversion.
+* **Convert All Frames:** applies to GIFs and videos.
+  * ON (default): every frame is converted to its own image.
+  * OFF: the file is converted to a single image instead.
 
-### Delete originals:
+* **JPEG File Extension:** choose whether JPEG files are saved as **.jpeg** (default) or **.jpg**. The files are identical either way. Only the name changes.
 
-* OFF: (Default) The original file (e.g., **image.png**) is left untouched.
+* **Auto-close Peggy:** when ON, Peggy quits by itself when a batch has finished.
 
-* ON: After a successful conversion, the original file is moved to the Trash.
+## Advanced Tab
 
-## Modifiers Tab
+* **Open Advanced Window Every Time:**
+  * OFF (default): conversions happen instantly using your default settings.
+  * ON: the [Advanced Conversion Window](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window) appears every time you drop files.
 
-This tab lets you set 'hotkeys' to temporarily change Peggy's behaviour for a single drop.
+* **Hotkey:** the keys to hold while dropping files to open the Advanced Conversion Window just for that drop. Choose any combination of **shift**, **ctrl**, **opt** and **cmd** (⌘ by default). This is greyed out while Open Advanced Window Every Time is on, because you don't need it.
 
-* Force advanced window: Hold this key (e.g., **⌘**) while dropping to show the [Advanced Conversion Window](https://github.com/PBhachu/Peggy/wiki/Advanced-Conversion-Window), even if 'Show advanced window' is turned off.
+* **Presets:** **Import Presets** and **Export Presets** let you back up your [presets](https://github.com/PBhachu/Peggy/wiki/Presets) or move them to another Mac.
 
-* Recursive folder drop: Hold this key (e.g., **⌥**) while dropping a folder to convert images in all of its subfolders.
+## Notifications Tab
 
-* Force delete originals: Hold this key (e.g., **⇧**) while dropping to move the originals to the Trash, even if 'Delete originals' is turned off.
+* **Notifications:** shows a notification when a batch finishes (for example, "Conversion complete"). This is OFF by default. The first time you turn it on, macOS may ask for permission. If notifications are switched off for Peggy in System Settings, Peggy will tell you and offer to open the right place.
 
-## Preferences Tab
+* **Play Notification Sound:** plays a sound when a conversion finishes or fails. This is OFF by default, and the option appears once Notifications is on.
 
-This tab controls the app's general behaviour.
+## Introduction Tab
 
-* Play sound after conversion: Plays a brief sound for each successful conversion.
-
-* Show summary notification: Shows a notification with batch results after processing (e.g., 'Converted 5 files').
-
-* Quit Peggy after conversion: Automatically closes the app after a batch finishes.
+A short guide to how Peggy works. You can also open it any time from **Help > Introduction**.
