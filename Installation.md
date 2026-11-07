@@ -1,4 +1,4 @@
-Peggy needs a Mac running **MacOS 14.6 (Sonoma) or newer**. It runs on both Apple silicon and Intel Macs.
+Peggy needs a Mac running **macOS 14.6 (Sonoma) or newer**. It runs on both Apple silicon and Intel Macs.
 
 ## Initial Installation
 

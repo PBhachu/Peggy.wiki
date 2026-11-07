@@ -2,7 +2,7 @@ Found a bug or have a feature request? The best place to report it is on the Git
 
 * [Open a new issue on GitHub](https://github.com/PBhachu/Peggy/issues)
 
-Please include your Mac's MacOS version, the version of Peggy (Peggy > About Peggy), and what you were converting (for example "a 5-page PDF" or "a HEIC photo").
+Please include your Mac's macOS version, the version of Peggy (Peggy > About Peggy), and what you were converting (for example "a 5-page PDF" or "a HEIC photo").
 
 ## Attaching Your Log File
 

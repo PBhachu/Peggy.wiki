@@ -1,4 +1,4 @@
-Peggy is designed to be simple and live in your Dock. It needs MacOS 14.6 (Sonoma) or newer.
+Peggy is designed to be simple and live in your Dock. It needs macOS 14.6 (Sonoma) or newer.
 
 ## 1. The Simple Drop
 

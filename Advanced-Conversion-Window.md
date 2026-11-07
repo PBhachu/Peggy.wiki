@@ -1,37 +1,59 @@
-The Advanced Conversion Window gives you fine-grained control over each conversion. You can access it by:
+The Advanced Conversion Window gives you fine-grained control over each conversion. You can open it by:
 
-1. Turning on the master toggle in **Settings > Conversion**.
+1. Holding down your hotkey (**⌘** by default) while you drop your files. You can change the hotkey in **Settings > Advanced**.
 
-2. Holding down the 'Force advanced window' modifier key (e.g., **⌘**) while dropping your files.
+2. Turning on **Open Advanced Window Every Time** in **Settings > Advanced**, so the window appears for every drop.
+
+When you are happy, click **Convert** (or press **⌘Return**). Click **Cancel** (or press **Esc**) to close the window without converting anything. The window remembers the settings you used last time, and the **Reset** button puts everything back to your defaults. Changes you make in the window never change your Settings.
 
 Here are the options available:
 
-## Output Format
+## Format
 
-Choose the file type you want to create. By default, this is JPEG, but you can also choose HEIC, PNG, TIFF, and more.
+Choose the file type you want to create. The four most common are **JPEG**, **PNG**, **HEIC** and **WEBP**. **Original** keeps each file in its own format, which is handy for just resizing or compressing. **More...** adds **BMP**, **GIF**, **PSD**, **TIFF** and **AVIF**.
 
-## Custom Compression
+## Presets
 
-This section lets you control the quality and file size.
+The stacked-layers button next to the format lets you save the current settings as a preset and apply it later in one click. See [Presets](https://github.com/PBhachu/Peggy/wiki/Presets).
 
-Compression Mode:
+## Quality or Max Size
 
-* Quality: Lets you set a quality percentage (e.g., 80%). This is predictable and fast.
+Next to the format is a control labelled **Quality**. Click its label to switch between the two ways of controlling file size:
 
-* File Size: Lets you set a target file size (e.g., 500 KB). Peggy will try its best to hit that target, which is great for web uploads.
+* **Quality:** set a quality percentage (for example 80%). This is predictable and fast.
 
-## Resize Output Images
+* **Max Size:** set a target file size in KB or MB (for example 500 KB). Peggy will try its best to hit that target, which is great for web uploads. If it can't reach the size, that file is skipped (and the notification tells you, if notifications are on).
 
-This section lets you change the dimensions of your images.
+Quality and Max Size apply to JPEG, HEIC and WEBP. Other formats don't have a quality setting.
 
-Resize Mode:
+## Resize Images
 
-* Percent: Lets you scale the image by a percentage (e.g., 50% for half-size).
+Choose how to change the dimensions of your images:
 
-* Pixels: Lets you set an exact width or height.
+* **Percent:** scale the image by a percentage with the **Scale** slider (for example 50% for half-size). You can also type a value.
 
-Maintain aspect ratio: When resizing by 'Pixels', this ensures your image does not get stretched or distorted.
+* **Pixels:** set an exact size.
+  * With the lock closed, the image is resized and keeps its proportions. Pick **Width**, **Height** or **Long Edge** and type the size in pixels.
+  * Click the lock to open it, and you can set both **W** and **H**. The image is then cropped to exactly that size.
 
-## Save to a specific folder
+When you drop a single image, an estimate of the new file size is shown at the bottom left. It isn't available for several files at once, folders, PDFs, GIFs or videos.
 
-This is the same setting as in the main **Settings** window, but it lets you override your default for just this one batch.
+## Output Folder
+
+This is the same setting as in the main **Settings** window, but it lets you override your default for just this batch.
+
+## The Bottom Row
+
+* **Metadata:** keep or remove the information stored in the image, such as camera details and location. When it is crossed out, the metadata is removed. Available for JPEG, HEIC, WEBP, TIFF and Original.
+
+* **File Naming** (the text-cursor button): turn on renaming for this batch and open the template editor. It starts from your Settings default, and any changes stay in this window. See [File Naming](https://github.com/PBhachu/Peggy/wiki/File-Naming). Click the button again to turn naming off.
+
+* **Include Subfolders:** appears when you drop a folder. Turn it on to include the subfolders for this batch.
+
+* **Delete Originals:** move the originals to the Trash after converting.
+
+* **Reset** (the circular arrow, or **⌘R**): put everything back to the defaults.
+
+## Using the Keyboard
+
+See [Keyboard Shortcuts](https://github.com/PBhachu/Peggy/wiki/Keyboard-Shortcuts) for all the shortcuts, including the arrow keys for nudging numbers.
