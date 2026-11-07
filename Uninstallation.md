@@ -4,9 +4,9 @@ To completely uninstall Peggy, you can remove the application and its related fi
 
 * Drag **Peggy.app** from your **Applications** folder to the Trash.
 
-## 2. Remove Settings & Logs (Optional)
+## 2. Remove Settings, Presets & Logs (Optional)
 
-Peggy stores its settings and logs in your user Library folder. If you want to remove these as well, you can.
+Peggy stores its settings, presets and logs in your user Library folder. If you want to remove these as well, you can.
 
 1. Open Finder.
 
@@ -16,6 +16,10 @@ Peggy stores its settings and logs in your user Library folder. If you want to r
 
 Now, find and delete the following items:
 
+* Settings: **~/Library/Preferences/com.pbhachu.peggy.plist**
+
+* Presets: **~/Library/Application Support/Peggy/** (back this up first if you want to keep your presets. You can also export them from **Settings > Advanced**)
+
 * Logs: **~/Library/Logs/Peggy/**
 
-* Preferences: **~/Library/Preferences/uk.co.pbhachu.Peggy.plist**
+* Cache: **~/Library/Caches/com.pbhachu.peggy**
