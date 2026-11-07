@@ -2,11 +2,13 @@ Found a bug or have a feature request? The best place to report it is on the Git
 
 * [Open a new issue on GitHub](https://github.com/PBhachu/Peggy/issues)
 
+Please include your Mac's MacOS version, the version of Peggy (Peggy > About Peggy), and what you were converting (for example "a 5-page PDF" or "a HEIC photo").
+
 ## Attaching Your Log File
 
 For bugs or conversion errors, the most helpful thing you can do is attach your Peggy log file. This file contains a detailed record of what the app was doing.
 
-**The log file contains no personal information.**
+**Before you share it:** the log lists the names of the files Peggy converted, and sometimes where they are on your Mac (including your macOS username). It doesn't include the contents of your files. Have a quick look through it first, and remove any lines you'd rather keep private.
 
 Easy way to find the log:
 
